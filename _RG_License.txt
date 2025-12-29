@@ -1,0 +1,37 @@
+By downloading RGame you agree to adhere to the flowing terms of use mentioned below:
+
+-----------------------------
+Personal use
+-----------------------------
+
+You may do anything to the files you add and MainScript.py plus Script.py. As for the other files contained in the same directory/folder this document is found in at the time of download 
+strictly including ALL files in the subdirectory/subfolder designated RGame you may only view and modify files with the extension of .py but not distribute them. Secondly for the other files not in human readable
+format(there is a reason) reverse engineering is strictly prohibited. Distribution of any files contained in the subdirectory/subfolder designated RGame is also very strictly prohibited.
+
+-----------------------------
+Commercial use
+-----------------------------
+
+This version of RGame is for Personal use only.
+
+-----------------------------
+Legal ownership
+-----------------------------
+
+Legal ownership of all files in the subdirectory designated RGame, MainScript.py and Script.py's initial content puls the file _RG_Debug.py are retained but the ownership as well as obviously this file any other file added and/or
+the modified content of MainScript.py and Script.py is to be passed on to the modifier/creator of said file(s).
+
+Any rights not mentioned are to be presumed retained and any further question on your rights concerning this software is to be emailed to GRabai1@outlook.com .
+
+The contents below are not to apply legitimately to the terms:
+
+Summary:
+
+The gist is don't distribute anything under the RGame folder and if you want to sell your software wait(at the time of writing) till the full version comes out - about 1 week to 1 month.
+As well as you only own stuff you add and  MainScript and Script.py if you modify them. :)
+
+
+
+Happy Coding
+
+Author: Gyula Rabai
